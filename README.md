@@ -4,7 +4,7 @@ Minecraftサーバー「ポン酢鯖」で使用していたワールドデー�
 
 ## ダウンロード
 
-最新版は [Releases](https://drive.google.com/file/d/182uek2byAF1ueNdaZBa9NGOIomjNQuxU/view?usp=drive_link) からダウンロードできます。
+最新版は [こちら](https://drive.google.com/file/d/182uek2byAF1ueNdaZBa9NGOIomjNQuxU/view?usp=drive_link) からダウンロードできます。
 
 ## 動作環境
 
